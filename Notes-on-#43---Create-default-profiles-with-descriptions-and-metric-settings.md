@@ -2,23 +2,21 @@
 
 ## Code quality
 
-Footprint metric: Complexity <br />
-Height metric: Lines of code <br />
-Color metric: Open issues <br />
+**Footprint metric:** Duplicated Lines <br />
+**Height metric:** Complexity <br />
+**Color metric:** Open issues <br />
 
-Main statement: Classes with high complexity and a lot of issues introduce / show technical depth 
-
-What to look for (good): Small green buildings <br />
-What to look for (bad): Red skyscraper buildings
+**Main statement:** Classes with high complexity and a lot of issues introduce / show technical depth <br />
+What to look for (good): Either small or thin green buildings <br />
+What to look for (bad): Red or bulky buildings
 
 ## Coverage analysis
 
-Footprint metric: Complexity <br />
-Height metric: Complexity / Lines of code (TBD) <br />
-Color metric: Code coverage <br />
+**Footprint metric:** Complexity <br />
+**Height metric:** Complexity / Lines of code (TBD) <br />
+**Color metric:** Code coverage <br />
 
-Main statement: Complex classes without an appropriate test coverage are hard to change / extend.
-
+**Main statement:** Complex classes without an appropriate test coverage are hard to change / extend. <br />
 What to look for (good): Small / green buildings <br />
 What to look for (bad): Big red buildings
 
