@@ -7,8 +7,8 @@
 **Color metric:** Open issues <br />
 
 **Main statement:** Classes with high complexity and a lot of issues introduce / show technical depth <br />
-What to look for (good): Either small or thin green buildings <br />
-What to look for (bad): Red or bulky buildings
+What to look for (good): Either flat or thin buildings <br />
+What to look for (bad): Red or massively bulky buildings
 
 ## Coverage analysis
 
