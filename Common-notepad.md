@@ -8,7 +8,7 @@ Footprint metric: Complexity <br />
 Height metric: Lines of code <br />
 Color metric: Open issues <br />
 
-Main statement: Classes with high complexity and a lot of issues introduce / show technical depht 
+Main statement: Classes with high complexity and a lot of issues introduce / show technical depth 
 
 What to look for (good): Small green buildings <br />
 What to look for (bad): Red skyscraper buildings
