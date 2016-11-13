@@ -1,3 +1,9 @@
+# Summary
+
+### Analysis metric api and database
+
+We can filter for "numbered" metrics and know if the direction of the values. But we do not get one important information: Which metrics are available for a current project.
+
 # Analysis metric api and database
 
 The SonarQube metric api gives us the the following:
