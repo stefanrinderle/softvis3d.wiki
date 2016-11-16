@@ -1,0 +1,6 @@
+- Namenlabels der Objekte in die Szene integrieren
+- District-Layout: Stadtviertel kompakter anordnen, ähnliche Größen dichter nebeneinander
+- Was bedeuten Haus, Stadtviertel Haushöhe und Hausbreite, Farben ...? Legende wäre nützlich
+- Mehr Infos zu einem ausgewählten Objekt (z.B. Gebäude) in Toolbar anzeigen
+- Objekte könnten ihre Interaktivität zeigen, indem sie bei Mouse-Over aufleuchten
+- die drei Icons unten rechts (Gebäude, Menü, Help) habe ich zuerst gar nicht wahrgenommen
