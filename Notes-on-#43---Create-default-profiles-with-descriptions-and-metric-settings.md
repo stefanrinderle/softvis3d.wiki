@@ -22,6 +22,8 @@ What to look for (bad): Big red buildings
 
 # Detailed analysis on possible metrics for footprint, height and scaling
 
+See [Screenshots](asserts/SoftVis3dSceenshots.pdf) for the info you need to read the text below.
+
 ## SCALING
 
 ### Linear vs. Linear (scaled)
