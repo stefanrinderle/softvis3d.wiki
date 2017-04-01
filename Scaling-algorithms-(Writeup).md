@@ -21,7 +21,7 @@ _Notice: The factor of this formula is independent for height and footprint._
 
 
 ## Logarithmic
-The logarithmic scaling method uses two different formulas, depending on the max value for the projects.
+The logarithmic scaling method uses two different formulas, depending on the max value for the projects. <br />
 _Notice: The choice (log base and exponent) of formula is independent for height and footprint._
 
 ### Small Scale Metrics (Maximum metric value is below 1400)
